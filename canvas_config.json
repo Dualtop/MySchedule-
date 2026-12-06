@@ -1,0 +1,18 @@
+{
+  "base_url": "https://northeastern.instructure.com",
+  "token": "14523~uCXcBya8XALMvkQuC8NCnLtKJuKJxc7uW6YxQu8kMhUPu6GutvHCy7utLDCtnPuk",
+  "course_map": {
+    "CHEM1151": "CHEM1151",
+    "MATH1342": "MATH1342",
+    "PHIL1145": "PHIL1145",
+    "GE1501": "GE1501",
+    "GE1000": "GE1000"
+  },
+  "fitbit": {
+    "client_id": "YOUR_CLIENT_ID",
+    "client_secret": "YOUR_CLIENT_SECRET",
+    "redirect_uri": "http://127.0.0.1:8080/callback",
+    "access_token": null,
+    "refresh_token": null
+  }
+}
